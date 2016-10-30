@@ -2,12 +2,11 @@
 
 
 ## Folders               |  Models                                      |  Description
-____________________________________________________________________________________________________________________________acannon                  | acannon, cnade                                | Adolf canon, one operating and one broken and 
+acannon                  | acannon, cnade                                | Adolf canon, one operating and one broken and 
                          |                                               | grenade as prop
-____________________________________________________________________________________________________________________________
+
 archeology               | obelisk and jug                               |missing models from rtcw
-____________________________________________________________________________________________________________________________
+
 book                     |book2                                          |added new book
-____________________________________________________________________________________________________________________________
-chandelier               | etl_wood and etl_wood_lt                      | new chandeliers
-____________________________________________________________________________________________________________________________
+
+chandelier  -  etl_wood and etl_wood_lt - new chandeliers
