@@ -1,7 +1,7 @@
 # NB! This list is not yet complete
 
 
-## Folders                  |     ## Models                                    |   ## Description
+## Folders               |  Models                                      |  Description
 ____________________________________________________________________________________________________________________________acannon                  | acannon, cnade                                | Adolf canon, one operating and one broken and 
                          |                                               | grenade as prop
 ____________________________________________________________________________________________________________________________
