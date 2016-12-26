@@ -4,25 +4,25 @@ radar source:
 
 ERROR: PicoLoadModel: Failed loading model models/mapobjects/props_sd/bunks_sd.md3
 
+Comment: here we can as well use the other one..
+
 
 fueldump source:
 ERROR: PicoLoadModel: Failed loading model models/mapobjects/furniture/furnace2.md3
 
+Comment: here we can as well use the other one..
 
 
 
 
 
 battery source:
-ERROR: PicoLoadModel: Failed loading model models/mapobjects/blitz_sd/blitzbody3_mm.md3
 
 ERROR: PicoLoadModel: Failed loading model models/mapobjects/toolshed/weldtankxl.md3
 
-railgun source:
+Comment: brought in my trolley instead..
 
-ERROR: PicoLoadModel: Failed loading model models/mapobjects/light/cagelighta5k.md3
-ERROR: PicoLoadModel: Failed loading model models/mapobjects/tree/dead_tree3.md3
-ERROR: PicoLoadModel: Failed loading model models/mapobjects/tree/dead_tree4.md3
+
 
 
 
