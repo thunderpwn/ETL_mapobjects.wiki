@@ -16,11 +16,9 @@ Comment: here we can as well use the other one..
 
 
 
-battery source:
 
-ERROR: PicoLoadModel: Failed loading model models/mapobjects/toolshed/weldtankxl.md3
 
-Comment: brought in my trolley instead..
+
 
 
 
